@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 echo 'Pulling code from Git repository...'
-                git 'https://github.com/Vaishnavisousuddi/01-maven-ci-pipeline.git'
+                git branch: 'main', url: 'https://github.com/Vaishnavisousuddi/01-maven-ci-pipeline.git'
             }
         }
 
